@@ -1,5 +1,5 @@
 ---
-title: "Statistical Efficiency of Distributional Temporal Difference"
+title: "Statistical Efficiency of Distributional Temporal Difference Learning"
 collection: publications
 permalink: /publication/distributionalTD2024
 author: Yang Peng, <strong>Liangyu Zhang</strong>, and Zhihua Zhang
